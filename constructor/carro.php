@@ -1,11 +1,14 @@
 <?php
-class Carro{
+class Coche{
     public $color;
     public $marca;
     public $modelo;
     public $velocidad;
     public $caballaje;
     public $puestos;
+
+
+    
     public function __construct($color,$marca,$modelo,$velocidad,$caballaje,$puestos)
     {
         $this ->color =$color;
